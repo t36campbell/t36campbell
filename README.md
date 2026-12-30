@@ -10,20 +10,3 @@
 <div align="center">
   <img src="https://wakatime.com/badge/user/738aac7f-8868-4bc3-a1df-4c36703ee4b6.svg" width="210">
 </div>
----
-
-<!--START_SECTION:waka-->
-📊 **This Week I Spent My Time On** 
-
-```text
-💬 Programming Languages: 
-Markdown                 2 hrs 3 mins        ███████████░░░░░░░░░░░░░░   45.99 % 
-Go                       48 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.99 % 
-JSON                     48 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.94 % 
-Bash                     27 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.39 % 
-TypeScript               10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.01 % 
-```
-
-
- Last Updated on 01/11/2026 10:09:06 UTC
-<!--END_SECTION:waka-->
